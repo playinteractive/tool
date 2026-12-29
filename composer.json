@@ -7,7 +7,7 @@
     "authors": [
         {
             "name": "Salvador Baqués",
-            "email": "salva@email5.com",
+            "email": "salva@email5.org",
             "homepage": "https://playinteractive.com",
             "role": "Developer"
         }
@@ -21,7 +21,11 @@
     ],
     "minimum-stability": "stable",
     "require": {
-        "php": ">=5.0.0"
+        "php": ">=8.4",
+        "ext-dom": "*",
+        "ext-intl": "*",
+        "ext-mbstring": "*",
+        "ext-simplexml": "*"
     },
     "autoload": {
         "psr-4": {
