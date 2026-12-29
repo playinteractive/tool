@@ -1,7 +1,7 @@
 {
     "name": "stage/tool",
     "type": "library",
-    "description": "Tools for Stage Framework.",
+    "description": "Core utilities and helper methods for Stage.",
     "homepage": "https://stage.work",
     "license": "MIT",
     "authors": [
@@ -16,9 +16,7 @@
         "issues": "https://github.com/playinteractive/tool/issues",
         "source": "https://github.com/playinteractive/tool"
     },
-    "keywords": [
-        "tools", "php", "stage framework", "domdocument", "shutdown", "validate", "status", "code", "replace", "https", "text", "validation"
-    ],
+    "keywords": ["php", "stage", "utilities", "helpers"],
     "minimum-stability": "stable",
     "require": {
         "php": ">=8.4",
