@@ -261,9 +261,9 @@ class Tool
 
     # ENCODE
 
-    public static function encode($value, ?int $flags = null, bool $json = false): string
+    public static function encode($value, ?int $flags = null, bool $json = false, bool $throw = true, bool $pretty = false): string
     {
-        if ($json) return json_encode($value, ($flags ?? (JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)) | JSON_HEX_TAG | JSON_THROW_ON_ERROR);
+        if ($json) return (string)json_encode($value, ($flags ?? (JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)) | JSON_HEX_TAG | ($throw ? JSON_THROW_ON_ERROR : JSON_INVALID_UTF8_SUBSTITUTE) | ($pretty ? JSON_PRETTY_PRINT : 0));
 
         return htmlspecialchars((string)$value, $flags ?? ENT_QUOTES, ini_get('default_charset'));
     }
